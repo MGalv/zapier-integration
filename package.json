@@ -1,0 +1,27 @@
+{
+  "name": "wistia-integration",
+  "version": "1.0.0",
+  "description": "Zapier integration for Wistia API",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "zapier test",
+    "validate": "zapier validate",
+    "push": "zapier push"
+  },
+  "keywords": [
+    "zapier",
+    "wistia",
+    "integration"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "zapier-platform-core": "15.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}
+
